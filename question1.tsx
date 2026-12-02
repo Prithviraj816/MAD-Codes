@@ -1,3 +1,5 @@
+ // To develop a Student Profile screen using React Native components such as View, Text, and Image.
+
 import React from 'react'; 
 import { View, Text, Image, StyleSheet } from 'react-native'; 
  
